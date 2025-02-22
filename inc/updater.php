@@ -2,10 +2,10 @@
 /**
  * Hook plugin updater from git repository
  *
- * @package accordion-block
+ * @package link-container-block
  */
 
-namespace Accordion_Block;
+namespace Link_Block;
 
 /**
  * Fetch and return plugin data from declared remote

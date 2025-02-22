@@ -1,20 +1,20 @@
 <?php
 /**
- * Plugin Name:       Accordion Block
- * Plugin URI:        https://github.com/moveyourdigital/wp-accordion-block
- * Description:       A simple and customizable accordion block for the WordPress block editor (Gutenberg).
- * Version:           0.1.3
+ * Plugin Name:       Link Container Block
+ * Plugin URI:        https://github.com/moveyourdigital/wp-link-container-block
+ * Description:       A simple and customizable link container block for the WordPress block editor (Gutenberg).
+ * Version:           0.1.0
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            Move Your Digital, Inc.
  * Author URI:        https://moveyourdigital.com
  * License:           GPLv2
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Update URI:        https://github.com/moveyourdigital/wp-accordion-block/raw/main/wp-info.json
- * Text Domain:       accordion-block
+ * Update URI:        https://github.com/moveyourdigital/wp-link-container-block/raw/main/wp-info.json
+ * Text Domain:       link-container-block
  * Domain Path:       /languages
  *
- * @package 		  accordion-block
+ * @package 		  link-container-block
  */
 
 /*
@@ -33,7 +33,7 @@ along with this program; if not, write to the Free Software
 Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 */
 
-namespace Accordion_Block;
+namespace Link_Block;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -149,7 +149,7 @@ add_action(
 	'init',
 	function () {
 		load_plugin_textdomain(
-			'accordion-block',
+			'link-container-block',
 			false,
 			dirname( plugin_basename( __FILE__ ) ) . '/languages/',
 		);
@@ -161,8 +161,7 @@ add_action(
 		 *
 		 * @see https://developer.wordpress.org/reference/functions/register_block_type/
 		 */
-		register_block_type( __DIR__ . '/build/accordion-group' );
-		register_block_type( __DIR__ . '/build/accordion-block' );
+		register_block_type( __DIR__ . '/build/link-container-block' );
 
 		/**
 		 * Loads plugin updater.
@@ -172,7 +171,7 @@ add_action(
 );
 
 /**
- * Feed accordion-block server
+ * Feed link-container-block server
  *
  * @since 0.1.0
  */

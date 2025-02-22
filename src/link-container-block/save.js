@@ -4,7 +4,7 @@
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
-import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, RichText, InnerBlocks } from '@wordpress/block-editor';
 
 /**
  * The save function defines the way in which the different attributes should
@@ -15,10 +15,21 @@ import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
  *
  * @return {Element} Element to render.
  */
-export default function Save() {
-    return (
-        <div {...useBlockProps.save({ className: 'wp-block-accordion-group' })}>
-            <InnerBlocks.Content />
-        </div>
-    );
+export default function Save( { attributes } ) {
+	const { href, onClick, newTab } = attributes;
+	const blockProps = useBlockProps.save();
+	const Tag = href ? 'a' : 'div';
+
+	return (
+		<Tag
+			{ ...blockProps }
+			href={ href || undefined }
+			target={ newTab ? '_blank' : undefined }
+			rel={ newTab ? 'noopener noreferrer' : undefined }
+			data-onclick={ onClick ? onClick : undefined }
+			onClick={ onClick ? () => new Function( onClick )() : undefined }
+		>
+			<InnerBlocks.Content />
+		</Tag>
+	);
 }

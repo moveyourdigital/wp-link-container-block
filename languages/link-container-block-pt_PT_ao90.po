@@ -1,0 +1,71 @@
+# Copyright (C) 2025 Move Your Digital, Inc.
+# This file is distributed under the GPLv2.
+msgid ""
+msgstr ""
+"Project-Id-Version: Link Container Block 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/link-container-"
+"block\n"
+"POT-Creation-Date: 2025-02-22T14:06:26+00:00\n"
+"PO-Revision-Date: 2025-02-22 14:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.3.2\n"
+"X-Domain: link-container-block\n"
+
+#. Plugin Name of the plugin
+msgid "Link Container Block"
+msgstr "Bloco de ligação"
+
+#. Plugin URI of the plugin
+msgid "https://github.com/moveyourdigital/wp-link-container-block"
+msgstr "https://github.com/moveyourdigital/wp-link-container-block"
+
+#. Description of the plugin
+msgid ""
+"A simple and customizable link container block for the WordPress block "
+"editor (Gutenberg)."
+msgstr ""
+"Um bloco de ligação simples e personalizável para o editor de blocos do "
+"WordPress (Gutenberg)."
+
+#. Author of the plugin
+msgid "Move Your Digital, Inc."
+msgstr "Move Your Digital, Inc."
+
+#. Author URI of the plugin
+msgid "https://moveyourdigital.com"
+msgstr "https://moveyourdigital.com"
+
+#: build/link-container-block/index.js:1 src/link-container-block/edit.js:40
+msgid "Link Settings"
+msgstr "Opções de ligação"
+
+#: build/link-container-block/index.js:1 src/link-container-block/edit.js:44
+msgid "Href Link"
+msgstr "Ligação href"
+
+#: build/link-container-block/index.js:1 src/link-container-block/edit.js:50
+msgid "Open in New Tab"
+msgstr "Abrir numa nova aba"
+
+#: build/link-container-block/index.js:1 src/link-container-block/edit.js:58
+msgid "Custom OnClick JavaScript"
+msgstr "Personalizar OnClick com JavaScript"
+
+#: build/link-container-block/index.js:1 src/link-container-block/edit.js:65
+msgid "Enter JavaScript code to execute when clicked."
+msgstr "Insira código JavaScript para executar ao clicar."
+
+#: build/link-container-block/block.json src/link-container-block/block.json
+msgctxt "block title"
+msgid "Link Item"
+msgstr "Ligação"
+
+#: build/link-container-block/block.json src/link-container-block/block.json
+msgctxt "block description"
+msgid "A simple and customizable link container block."
+msgstr "Um bloco de ligação simples e personalizável."

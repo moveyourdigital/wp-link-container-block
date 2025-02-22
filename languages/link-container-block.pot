@@ -1,0 +1,72 @@
+# Copyright (C) 2025 Move Your Digital, Inc.
+# This file is distributed under the GPLv2.
+msgid ""
+msgstr ""
+"Project-Id-Version: Link Container Block 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/link-container-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-02-22T14:06:26+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: link-container-block\n"
+
+#. Plugin Name of the plugin
+msgid "Link Container Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://github.com/moveyourdigital/wp-link-container-block"
+msgstr ""
+
+#. Description of the plugin
+msgid "A simple and customizable link container block for the WordPress block editor (Gutenberg)."
+msgstr ""
+
+#. Author of the plugin
+msgid "Move Your Digital, Inc."
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://moveyourdigital.com"
+msgstr ""
+
+#: build/link-container-block/index.js:1
+#: src/link-container-block/edit.js:40
+msgid "Link Settings"
+msgstr ""
+
+#: build/link-container-block/index.js:1
+#: src/link-container-block/edit.js:44
+msgid "Href Link"
+msgstr ""
+
+#: build/link-container-block/index.js:1
+#: src/link-container-block/edit.js:50
+msgid "Open in New Tab"
+msgstr ""
+
+#: build/link-container-block/index.js:1
+#: src/link-container-block/edit.js:58
+msgid "Custom OnClick JavaScript"
+msgstr ""
+
+#: build/link-container-block/index.js:1
+#: src/link-container-block/edit.js:65
+msgid "Enter JavaScript code to execute when clicked."
+msgstr ""
+
+#: build/link-container-block/block.json
+#: src/link-container-block/block.json
+msgctxt "block title"
+msgid "Link Item"
+msgstr ""
+
+#: build/link-container-block/block.json
+#: src/link-container-block/block.json
+msgctxt "block description"
+msgid "A simple and customizable link container block."
+msgstr ""

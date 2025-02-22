@@ -2,7 +2,7 @@
 /**
  * Functions file.
  *
- * @package accordion-block
+ * @package link-container-block
  */
 
-namespace Accordion_Block;
+namespace Link_Block;

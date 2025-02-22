@@ -21,7 +21,7 @@
  * @link       https://moveyourdigital.com
  * @since      1.0.0
  *
- * @package    accordion-block
+ * @package    link-container-block
  */
 
 // If uninstall not called from WordPress, then exit.
