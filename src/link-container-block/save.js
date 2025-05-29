@@ -4,7 +4,7 @@
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
-import { useBlockProps, RichText, InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
 
 /**
  * The save function defines the way in which the different attributes should
@@ -18,7 +18,7 @@ import { useBlockProps, RichText, InnerBlocks } from '@wordpress/block-editor';
 export default function Save( { attributes } ) {
 	const { href, onClick, newTab } = attributes;
 	const blockProps = useBlockProps.save();
-	const Tag = href ? 'a' : 'div';
+	const Tag = href ? 'a' : 'button';
 
 	return (
 		<Tag

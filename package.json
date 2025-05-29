@@ -1,6 +1,6 @@
 {
 	"name": "link-container-block",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "A simple and customizable **link container block** for the WordPress block editor (Gutenberg). This block acts as a **wrapper** for other blocks while providing a customizable `href` and `onClick` attribute.",
 	"author": "The WordPress Contributors",
 	"license": "GPLv2.0",
