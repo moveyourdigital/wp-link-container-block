@@ -13,12 +13,10 @@ import { __ } from '@wordpress/i18n';
  */
 import {
 	useBlockProps,
-	RichText,
 	InnerBlocks,
 	InspectorControls,
-	MediaUpload,
 } from '@wordpress/block-editor';
-import { PanelBody, SelectControl, Button } from '@wordpress/components';
+import { PanelBody, TextControl, ToggleControl } from '@wordpress/components';
 
 /**
  * The edit function describes the structure of your block in the context of the

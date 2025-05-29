@@ -66,6 +66,9 @@ Yes, the block is designed to work with any Gutenberg-compatible theme. However,
 
 ## 📜 Changelog
 
+### v0.1.1
+- Generates button when href is not provided
+
 ### v0.1.0
 - Initial release 🎉
 - Added support for wrapping inner blocks inside a clickable container.
